@@ -1,0 +1,60 @@
+<resources>
+    <string name="app_name">Эмоции</string>
+    <string name="onboarding_welcome_title">Добро пожаловать! Давайте познакомимся.</string>
+    <string name="label_name">Имя</string>
+    <string name="label_age">Возраст</string>
+    <string name="label_gender">Пол</string>
+    <string name="gender_male">М</string>
+    <string name="gender_female">Ж</string>
+    <string name="label_zodiac">Знак зодиака</string>
+    <string name="btn_start_journey">Начать путь</string>
+
+    <!-- Home Screen -->
+    <string name="home_title">Добавить эмоцию %s</string>
+    <string name="desc_menu">Меню</string>
+    <string name="home_feeling_question">Как вы себя чувствуете?</string>
+    <string name="label_intensity">Интенсивность: %1$d</string>
+    <string name="label_note_optional">Заметка (необязательно)</string>
+    <string name="btn_save">Сохранить</string>
+
+    <!-- Emotions -->
+    <string name="emotion_happy">Счастливый</string>
+    <string name="emotion_sad">Грустный</string>
+    <string name="emotion_angry">Злой</string>
+    <string name="emotion_anxious">Тревожный</string>
+    <string name="emotion_neutral">Нейтральный</string>
+    <string name="emotion_excited">Взволнованный</string>
+
+    <!-- Calendar Screen -->
+    <string name="calendar_title">Календарь</string>
+    <string name="day_mon">Пн</string>
+    <string name="day_tue">Вт</string>
+    <string name="day_wed">Ср</string>
+    <string name="day_thu">Чт</string>
+    <string name="day_fri">Пт</string>
+    <string name="day_sat">Сб</string>
+    <string name="day_sun">Вс</string>
+
+    <!-- Stats Screen -->
+    <string name="stats_title">Статистика</string>
+    <string name="stats_distribution_header">Распределение эмоций</string>
+    <string name="stats_period_day">День</string>
+    <string name="stats_period_week">Неделя</string>
+    <string name="stats_period_month">Месяц</string>
+    <string name="stats_period_year">Год</string>
+    <string name="stats_no_data">Нет данных за этот период</string>
+
+    <!-- Tips Screen -->
+    <string name="tips_title">Советы на день</string>
+    <string name="tip_1">Сделайте глубокий вдох, если чувствуете себя перегруженным.</string>
+    <string name="tip_2">Запишите три вещи, за которые вы благодарны сегодня.</string>
+    <string name="tip_3">Короткая прогулка поможет очистить мысли.</string>
+    <string name="tip_4">Поговорите с другом о своих чувствах.</string>
+    <string name="tip_5">Помните, что испытывать разные эмоции — это нормально.</string>
+
+    <!-- Navigation Drawer -->
+    <string name="menu_home">Главная</string>
+    <string name="menu_calendar">Календарь</string>
+    <string name="menu_stats">Статистика</string>
+    <string name="menu_tips">Советы</string>
+</resources>

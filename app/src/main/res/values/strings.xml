@@ -1,3 +1,60 @@
 <resources>
     <string name="app_name">Emotions</string>
+    <string name="onboarding_welcome_title">Welcome! Let\'s get to know you.</string>
+    <string name="label_name">Name</string>
+    <string name="label_age">Age</string>
+    <string name="label_gender">Gender</string>
+    <string name="gender_male">M</string>
+    <string name="gender_female">W</string>
+    <string name="label_zodiac">Zodiac Sign</string>
+    <string name="btn_start_journey">Start Journey</string>
+
+    <!-- Home Screen -->
+    <string name="home_title">Add Emotion %s</string>
+    <string name="desc_menu">Menu</string>
+    <string name="home_feeling_question">How are you feeling?</string>
+    <string name="label_intensity">Intensity: %1$d</string>
+    <string name="label_note_optional">Note (optional)</string>
+    <string name="btn_save">Save</string>
+
+    <!-- Emotions -->
+    <string name="emotion_happy">Happy</string>
+    <string name="emotion_sad">Sad</string>
+    <string name="emotion_angry">Angry</string>
+    <string name="emotion_anxious">Anxious</string>
+    <string name="emotion_neutral">Neutral</string>
+    <string name="emotion_excited">Excited</string>
+
+    <!-- Calendar Screen -->
+    <string name="calendar_title">Calendar</string>
+    <string name="day_mon">Mon</string>
+    <string name="day_tue">Tue</string>
+    <string name="day_wed">Wed</string>
+    <string name="day_thu">Thu</string>
+    <string name="day_fri">Fri</string>
+    <string name="day_sat">Sat</string>
+    <string name="day_sun">Sun</string>
+
+    <!-- Stats Screen -->
+    <string name="stats_title">Statistics</string>
+    <string name="stats_distribution_header">Your Emotion Distribution</string>
+    <string name="stats_period_day">Day</string>
+    <string name="stats_period_week">Week</string>
+    <string name="stats_period_month">Month</string>
+    <string name="stats_period_year">Year</string>
+    <string name="stats_no_data">No data for this period</string>
+
+    <!-- Tips Screen -->
+    <string name="tips_title">Daily Tips</string>
+    <string name="tip_1">Take a deep breath when you feel overwhelmed.</string>
+    <string name="tip_2">Write down three things you are grateful for today.</string>
+    <string name="tip_3">A short walk can help clear your mind.</string>
+    <string name="tip_4">Talk to a friend about how you feel.</string>
+    <string name="tip_5">Remember that it\'s okay not to be okay.</string>
+
+    <!-- Navigation Drawer -->
+    <string name="menu_home">Home</string>
+    <string name="menu_calendar">Calendar</string>
+    <string name="menu_stats">Statistics</string>
+    <string name="menu_tips">Tips</string>
 </resources>

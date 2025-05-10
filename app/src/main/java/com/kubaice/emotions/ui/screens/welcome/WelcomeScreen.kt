@@ -1,33 +1,18 @@
 package com.kubaice.emotions.ui.screens.welcome
 
-import androidx.compose.foundation.background
-import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.material3.CircularProgressIndicator
 import androidx.compose.runtime.Composable
+import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.res.colorResource
-import androidx.compose.ui.tooling.preview.Preview
-import com.kubaice.emotions.R
+import androidx.hilt.navigation.compose.hiltViewModel
 
 @Composable
-fun WelcomeScreen() {
-
-    WelcomeScreenContent()
-}
-
-@Composable
-private fun WelcomeScreenContent() {
-
-    Column(
-        modifier = Modifier
-            .background(colorResource(R.color.background_primary))
-    ) {
-
+fun WelcomeScreen(
+    viewModel: WelcomeViewModel = hiltViewModel()
+) {
+    Box(modifier = Modifier.fillMaxSize(), contentAlignment = Alignment.Center) {
+        CircularProgressIndicator()
     }
-}
-
-@Composable
-@Preview
-fun WelcomeScreenPreview() {
-
-    WelcomeScreenContent()
 }
