@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="cards_green">#9EA882</color>
+    <color name="cards_yellow">#ffe596</color>
+    <color name="cards_pink">#F7C1D8</color>
+    <color name="cards_blue">#C4F3FC</color>
+    <color name="cards_brown">#E1D0C7</color>
+    <color name="cards_gray">#CCCCCC</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="background_primary">#E3F0BB</color>
+</resources>

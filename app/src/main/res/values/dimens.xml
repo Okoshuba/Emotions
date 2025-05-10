@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+<!--    text size-->
+    <dimen name="title_size">38sp</dimen>
+    <dimen name="subtitle_1_size">28sp</dimen>
+    <dimen name="subtitle_2_size">22sp</dimen>
+    <dimen name="paragraph_small_size">16sp</dimen>
+
+<!--    text line heights-->
+    <dimen name="title_size_line_height">48sp</dimen>
+    <dimen name="subtitle_1_line_height">48sp</dimen>
+    <dimen name="subtitle_2_line_height">24sp</dimen>
+    <dimen name="paragraph_small_line_height">24sp</dimen>
+</resources>
