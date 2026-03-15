@@ -6,7 +6,7 @@ import androidx.lifecycle.viewModelScope
 import com.kubaice.emotions.data.db.emotion.EmotionEntity
 import com.kubaice.emotions.domain.EmotionRepository
 import com.kubaice.emotions.domain.UserRepository
-import com.kubaice.emotions.ui.UserModel
+import com.kubaice.emotions.ui.models.UserModel
 import dagger.hilt.android.lifecycle.HiltViewModel
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
